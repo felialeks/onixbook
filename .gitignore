@@ -1,0 +1,11 @@
+# Service files, backups and local secrets
+.DS_Store
+Thumbs.db
+*.log
+*.zip
+.env
+.env.*
+node_modules/
+dist/
+.vscode/
+.idea/
