@@ -129,8 +129,8 @@
         <section class="py-5" id="order" aria-labelledby="order-title">
             <div class="container">
                 <h2 class="section-title mb-4" id="order-title">Оформлення замовлення</h2>
-                <!-- Форма демонстраційна: серверного обробника замовлень поки немає. -->
-                <form class="order-form row g-3 p-4 rounded-3 border" action="#" method="post">
+                <p class="text-muted small">Демонстраційна форма: замовлення не надсилається, дані не зберігаються.</p>
+                <form class="order-form row g-3 p-4 rounded-3 border">
                     <div class="col-12 col-md-6">
                         <label for="username" class="form-label">Ваше ім'я:</label>
                         <input type="text" class="form-control" id="username" name="username" placeholder="Олександра" autocomplete="name" required>
@@ -154,6 +154,7 @@
                         <button class="btn btn-primary" type="submit">Оформити замовлення</button>
                     </div>
                 </form>
+                <div id="order-status" role="status" aria-live="polite" class="alert alert-success mt-3" hidden></div>
             </div>
         </section>
     </main>
@@ -183,5 +184,6 @@
     </footer>
     <!-- Bootstrap bundle: потрібний для згортання мобільного меню -->
     <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js" defer></script>
 </body>
 </html>
