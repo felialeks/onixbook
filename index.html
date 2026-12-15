@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OnixBook. Місце, де починаються улюблені історії</title>
+    <meta name="description" content="Книжкове видавництво з онлайн бібліотекою, передзамовленням, доставкою.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <!-- Bootstrap 5.3.6: локальний CSS фреймворка -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- Власні стилі завжди підключаються ПІСЛЯ Bootstrap -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <!-- navbar і navbar-expand-lg замінюють власний Flexbox з ЛР5 -->
+        <nav class="navbar navbar-expand-lg navbar-light bg-light border-bottom site-header" aria-label="Головна навігація">
+            <div class="container">
+                <a class="navbar-brand fw-bold site-logo" href="index.html">OnixBook.</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#mainMenu" aria-controls="mainMenu"
+                        aria-expanded="false" aria-label="Відкрити або закрити меню">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainMenu">
+                    <ul class="navbar-nav ms-auto gap-lg-3">
+                        <li class="nav-item"><a class="nav-link" href="#catalog">Каталог</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#delivery">Доставка</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#order">Замовлення</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Банер: оформлення через утиліти Bootstrap -->
+        <section class="hero bg-light py-5" aria-labelledby="hero-title">
+            <div class="container">
+                <div class="hero-content p-4 p-lg-5 rounded-3">
+                    <p class="hero-eyebrow mb-3 text-uppercase">Книжкове видавництво</p>
+                    <h1 id="hero-title" class="display-5 fw-bold mb-3">Місце, де починаються улюблені історії!</h1>
+                    <p class="hero-text lead mb-4">Відкривайте нові світи разом з OnixBook: обирайте книги,
+                       які надихають, захоплюють і залишаються з вами надовго.</p>
+                    <a class="btn btn-primary" href="#catalog">Переглянути каталог</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 12-колонкова сітка Bootstrap: 1 / 2 / 3 картки залежно від екрана -->
+        <section class="py-5" id="catalog" aria-labelledby="catalog-title">
+            <div class="container">
+                <h2 class="section-title mb-4" id="catalog-title">Каталог</h2>
+                <div class="row g-4">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100 shadow-sm book-card">
+                            <img src="images/book1.jpg" class="card-img-top book-cover" alt="Обкладинка книги Поєднані вогнем">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5">Поєднані вогнем</h3>
+                                <p class="card-text text-muted">Два ворогуючі клани, розділені вічною кригою та застарілою ворожнечею...</p>
+                                <p class="book-price fw-bold mb-3">580 грн</p>
+                                <a class="btn btn-primary mt-auto" href="#order" aria-label="Замовити книгу Поєднані вогнем">Замовити</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100 shadow-sm book-card">
+                            <img src="images/book2.jpg" class="card-img-top book-cover" alt="Обкладинка книги Відчуждені">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5">Відчуждені</h3>
+                                <p class="card-text text-muted">У світі майбутнього емоції визнано головною загрозою для суспільства...</p>
+                                <p class="book-price fw-bold mb-3">670 грн</p>
+                                <a class="btn btn-primary mt-auto" href="#order" aria-label="Замовити книгу Відчуждені">Замовити</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100 shadow-sm book-card">
+                            <img src="images/book3.jpg" class="card-img-top book-cover" alt="Обкладинка книги Полювання на мисливицю">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5">Полювання на мисливицю</h3>
+                                <p class="card-text text-muted">Вона думала, що веде гру. Але насправді грали нею...</p>
+                                <p class="book-price fw-bold mb-3">520 грн</p>
+                                <a class="btn btn-primary mt-auto" href="#order" aria-label="Замовити книгу Полювання на мисливицю">Замовити</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5" id="delivery" aria-labelledby="delivery-title">
+            <div class="container">
+                <h2 class="section-title mb-4" id="delivery-title">Умови доставки</h2>
+                <div class="table-responsive">
+                    <table class="table table-bordered table-hover align-middle delivery-table">
+                        <thead class="table-light">
+                            <tr>
+                                <th scope="col">Сума замовлення</th>
+                                <th scope="col">Термін доставки</th>
+                                <th scope="col">Вартість доставки</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>До 500 грн</td><td>2–4 дні</td><td>80 грн</td></tr>
+                            <tr><td>Від 500 до 1000 грн</td><td>2–3 дні</td><td>50 грн</td></tr>
+                            <tr><td>Понад 1000 грн</td><td>1–3 дні</td><td>Безкоштовно</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5" id="order" aria-labelledby="order-title">
+            <div class="container">
+                <h2 class="section-title mb-4" id="order-title">Оформлення замовлення</h2>
+                <!-- Форма демонстраційна: серверного обробника замовлень поки немає. -->
+                <form class="order-form row g-3 p-4 rounded-3 border" action="#" method="post">
+                    <div class="col-12 col-md-6">
+                        <label for="username" class="form-label">Ваше ім'я:</label>
+                        <input type="text" class="form-control" id="username" name="username" placeholder="Олександра" autocomplete="name" required>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <label for="phone" class="form-label">Телефон:</label>
+                        <input type="tel" class="form-control" id="phone" name="phone" placeholder="+380XXXXXXXXX" autocomplete="tel" required>
+                    </div>
+                    <div class="col-12">
+                        <label for="delivery-method" class="form-label">Спосіб отримання:</label>
+                        <select class="form-select" id="delivery-method" name="delivery-method">
+                            <option value="delivery">Доставка</option>
+                            <option value="pickup">Самовивіз</option>
+                        </select>
+                    </div>
+                    <div class="col-12">
+                        <label for="comment" class="form-label">Коментар:</label>
+                        <textarea class="form-control" id="comment" name="comment" rows="4"></textarea>
+                    </div>
+                    <div class="col-12">
+                        <button class="btn btn-primary" type="submit">Оформити замовлення</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer bg-light border-top py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-12 col-md-4">
+                    <a href="index.html" class="footer-logo fw-bold text-decoration-none">OnixBook.</a>
+                    <p class="mt-2 mb-0">Місце, де починаються улюблені історії.</p>
+                </div>
+                <nav class="col-12 col-md-4" aria-label="Навігація в підвалі">
+                    <h2 class="footer-heading h5 mb-3">Навігація</h2>
+                    <ul class="list-unstyled mb-0">
+                        <li class="mb-2"><a href="#catalog">Каталог</a></li>
+                        <li class="mb-2"><a href="#delivery">Доставка</a></li>
+                        <li><a href="#order">Замовлення</a></li>
+                    </ul>
+                </nav>
+                <div class="col-12 col-md-4">
+                    <h2 class="footer-heading h5 mb-3">Про видавництво</h2>
+                    <p>OnixBook — простір книжок, натхнення та нових історій.</p>
+                    <p class="small mb-0">© OnixBook, 2026</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Bootstrap bundle: потрібний для згортання мобільного меню -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
